@@ -21,7 +21,7 @@ Branch model: `dev` (default) → `main` (release). Branch from `dev`, PR back i
 
 ## Pull requests
 
-Open and push PRs via the **`ca-pr-opener`** agent (`ca-claude-plugin`) — never a bare `gh pr create`. The agent applies the full metadata set in one pass: labels (incl. `ai-assisted`), Type, assignee, milestone, project-board attachment + Status/Priority/Track/Origin/AB#/Component, parent linkage, and AI attribution. A hand-rolled `gh pr create` reliably under-fills. Where a repo enables it (via the Keystone `require-pr-labels` workflow), the CI gate is the backstop, not a substitute. See `AGENTS.md` and the canonical Keystone doc [`ai-agent-operational-rules.md` §3](https://github.com/ChannelAssist/Keystone/blob/dev/content/governance/best-practices/ai-agent-operational-rules.md).
+Open and update PRs via the **`ca-pr-opener`** agent (`ca-claude-plugin`) — never a bare `gh pr create`. The agent applies the full metadata set in one pass: labels (incl. `ai-assisted`), Type, assignee, milestone, project-board attachment + Status/Priority/Track/Origin/AB#/Component, parent linkage, and AI attribution. A hand-rolled `gh pr create` reliably under-fills. Where a repo enables it (via the Keystone `require-pr-labels` workflow), the CI gate is the backstop, not a substitute. See `AGENTS.md` and the canonical Keystone doc [`ai-agent-operational-rules.md` §3](https://github.com/ChannelAssist/Keystone/blob/dev/content/governance/best-practices/ai-agent-operational-rules.md).
 
 ## References
 
