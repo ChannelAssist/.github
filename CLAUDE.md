@@ -19,6 +19,10 @@ Branch model: `dev` (default) → `main` (release). Branch from `dev`, PR back i
 - `Refs: AB#<id>` footer when there's an Azure Boards work item
 - Branch naming: `feature/<desc>-AB#<id>` or `bugfix/<desc>-AB#<id>` (`docs/` and `chore/` exceptions documented in `branch-name-check`)
 
+## Pull requests
+
+Open and push PRs via the **`ca-pr-opener`** agent (`ca-claude-plugin`) — never a bare `gh pr create`. The agent applies the full metadata set in one pass: labels (incl. `ai-assisted`), Type, assignee, milestone, project-board attachment + Status/Priority/Track/Origin/AB#/Component, parent linkage, and AI attribution. A hand-rolled `gh pr create` reliably under-fills. The `require-pr-labels` CI gate is the backstop, not a substitute. See `AGENTS.md` and the canonical Keystone doc `content/governance/best-practices/ai-agent-operational-rules.md` §3.
+
 ## References
 
 - [SDLC Policy](https://channelassist.sharepoint.com/:w:/s/SecOps/IQDrDet6p11DSZ0JEQ5EoxwlATY3M780wzBX6lGpprsSmvU?e=3uLo7n)
